@@ -1,0 +1,9 @@
+word	min_sim	synset1	definition1	synset2	definition2
+bat	0.1000	bat.n.01	nocturnal mouselike mammal with forelimbs modified to form membranous wings and anatomical adaptations for echolocation by which they navigate	bat.n.02	(baseball) a turn trying to get a hit
+bank	0.0952	bank.n.05	a supply or stock held in reserve for future use (especially in emergencies)	savings_bank.n.02	a container (usually with a slot in the top) for keeping money at home
+crane	0.3636	crane.n.04	lifts and moves heavy objects; lifting tackle is suspended from a pivoted boom that rotates around a vertical axis	crane.n.05	large long-necked wading bird of marshes and plains in many parts of the world
+seal	0.0952	seal.n.05	a stamp affixed to a document (as to attest to its authenticity or to seal it)	seal.n.09	any of numerous marine mammals that come on shore to breed; chiefly of cold regions
+bark	0.1000	bark.n.02	a noise resembling the bark of a dog	bark.n.03	a sailing ship with 3 (or more) masts
+pitcher	0.1111	pitcher.n.02	an open vessel with a handle and a spout for pouring	pitcher.n.05	the position on a baseball team of the player who throws the ball for a batter to try to hit
+organ	0.1000	organ.n.02	a government agency or instrument devoted to the performance of some specific function	organ.n.04	a periodical that is published by a special interest group
+drill	0.0833	drill.n.02	similar to the mandrill but smaller and less brightly colored	exercise.n.03	systematic training by multiple repetitions

@@ -1,0 +1,8 @@
+bat
+bank
+crane
+seal
+bark
+pitcher
+organ
+drill
